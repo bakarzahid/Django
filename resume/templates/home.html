@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content1 %}
+
+<div class="d-flex flex-column align-items-center my-5 animate-fade-in">
+  <div class="circular-image-container mb-4 animate-fade-in">
+    <img
+      class="circular-image"
+      src="{% static 'images/im.jpg' %}"
+      alt="Your Photo"
+    >
+  </div>
+
+  <div class="text-center mt-3">
+    <h4 class="title animate-fade-in"> Hi, my name is </h4>
+    <div class="name animate-fade-in">
+      <h1>Abubakar</h1>
+      <h2>I am a Web Developer</h2>
+    </div>
+    <div class="col-12 text-center mt-3">
+      <div class="d-flex justify-content-center align-items-center gap-3 my-5">
+        <a href="https://www.linkedin.com/in/abubakar-zahid-bb855a334/" target="_blank" class="animate-pulse">
+          <img src="{% static 'images/linkendin.png' %}" width="50" height="50" class="social_links" alt="LinkedIn">
+        </a>
+        <a href="https://x.com/AbubakarZa92758" target="_blank" class="animate-pulse">
+          <img src="{% static 'images/twitter.jpg' %}" width="50" height="50" class="social_links" alt="Twitter">
+        </a>
+        <a href="https://www.instagram.com/itx_abubakar._0/" target="_blank" class="animate-pulse">
+          <img src="{% static 'images/insta.jpg' %}" width="50" height="50" class="social_links" alt="Instagram">
+        </a>
+        <a href="https://github.com/bakarzahid" target="_blank" class="animate-pulse">
+          <img src="{% static 'images/github.png' %}" width="50" height="50" class="social_links" alt="Github">
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

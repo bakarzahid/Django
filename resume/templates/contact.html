@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content1 %}
+
+<div class="row my-5 align-items-center text-light" style="min-height: 400px;">
+    
+    <div class="col-md-5 d-flex flex-column justify-content-center align-items-center text-center mb-4 mb-md-0 animate-fade-in" style="background-color: #1a1a2e; border-radius: 15px; padding: 40px;">
+        <h1 class="fw-bold mb-3">Stay connected</h1>
+        <h4 class="mb-4">abubakarzahid211@gmail.com</h4>
+        <div class="d-flex gap-4">
+            <a href="https://www.linkedin.com/in/abubakar-zahid-bb855a334/" target="_blank" class="social_links animate-pulse">
+                <img src="{% static 'images/linkendin.png' %}" width="50" height="50" alt="LinkedIn">
+            </a>
+            <a href="https://x.com/AbubakarZa92758" target="_blank" class="social_links animate-pulse">
+                <img src="{% static 'images/twitter.jpg' %}" width="50" height="50" alt="Twitter">
+            </a>
+            <a href="https://www.instagram.com/itx_abubakar._0/" target="_blank" class="social_links animate-pulse">
+                <img src="{% static 'images/insta.jpg' %}" width="50" height="50" alt="Instagram">
+            </a>
+            <a href="https://github.com/bakarzahid" target="_blank" class="social_links animate-pulse">
+                <img src="{% static 'images/github.png' %}" width="50" height="50" alt="Github">
+            </a>
+        </div>
+    </div>
+
+    <div class="col-md-6 offset-md-1 animate-fade-in">
+        <div class="form-container p-4 rounded" style="background: linear-gradient(135deg, #f0f0f0, #d9d9d9); box-shadow: 0 8px 20px rgba(0,0,0,0.15);">
+            <form>
+                <div class="mb-3">
+                    <label for="name" class="form-label text-dark">Name</label>
+                    <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="email" class="form-label text-dark">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="phone" class="form-label text-dark">Phone no</label>
+                    <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number">
+                </div>
+
+                <div class="mb-3">
+                    <label for="msg" class="form-label text-dark">Message</label>
+                    <textarea class="form-control" id="msg" rows="4" placeholder="Your message"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 animate-pulse">Submit</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+{% endblock content1 %}

@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content1 %}
+
+<div class="row my-5 align-items-center animate-fade-in">
+  
+  <div class="col-md-4 d-flex justify-content-center">
+    <img 
+      src="{% static 'images/im.jpg' %}" 
+      alt="Profile Photo" 
+      class="about_image rounded-circle animate-fade-in"
+    >
+  </div>
+
+  <div class="col-md-8 text-light animate-fade-in">
+    <h2>Hello!</h2>
+
+    <p class="fs-5">
+      I’m a passionate full-stack developer who loves turning ideas into real web products. Over the 
+      last few years I’ve built everything from simple landing pages to full-blown web applications, 
+      handling both the user-facing front end and the server-side back end.
+    </p>
+
+    <p class="fs-5">
+      On the front end I work with modern tools like React, Vue or plain JavaScript/HTML/CSS to craft 
+      intuitive, responsive interfaces that look great on any device. On the back end I’ve designed 
+      and maintained RESTful APIs using frameworks such as Django connecting them to SQL databases 
+      (PostgreSQL, MySQL) to store and serve data reliably.
+    </p>
+
+    <p class="fs-5">
+      In my portfolio you’ll find:<br>
+      • Real-world projects — e-commerce stores, dashboards, CMS<br>
+      • Interactive demos — live UIs with React/Vue and Django/Express back ends<br>
+      • Code samples — clean, commented snippets showing API design, models and front end patterns<br><br>
+      Whether you need a single-page marketing site or a scalable platform, I bring both technical 
+      skill and a product mindset. Let’s build something great together!
+    </p>
+  </div>
+</div>
+
+<div class="row my-5 animate-fade-in">
+  <div class="col-12 text-center mb-4">
+    <h2 style="color: #4fffb0;"> My Tech Stack </h2>
+  </div>
+
+  <div class="col-12 d-flex justify-content-center align-items-center flex-wrap gap-4">
+    <img
+      src="{% static 'images/html.png' %}"
+      alt="HTML5"
+      width="70"
+      height="70"
+      class="animate-pulse"
+    >
+    <img
+      src="{% static 'images/css.png' %}"
+      alt="CSS3"
+      width="70"
+      height="70"
+      class="animate-pulse"
+    >
+    <img
+      src="{% static 'images/js.png' %}"
+      alt="JavaScript"
+      width="70"
+      height="70"
+      class="animate-pulse"
+    >
+    <img
+      src="{% static 'images/python.jpg' %}"
+      alt="Python"
+      width="70"
+      height="70"
+      class="animate-pulse"
+    >
+    <img
+      src="{% static 'images/react.png' %}"
+      alt="React"
+      width="70"
+      height="70"
+      class="animate-pulse"
+    >
+  </div>
+</div>
+{% endblock content1 %}
